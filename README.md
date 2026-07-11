@@ -1,4 +1,4 @@
-#Chronic Kidney Disease (CKD) - Exploratory Data Analysis
+# Chronic Kidney Disease (CKD) - Exploratory Data Analysis
 
 ##Project Overview
 
@@ -8,7 +8,7 @@ The primary objective is to analyze the dataset before applying preprocessing te
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 The dataset contains patient medical records with various clinical attributes such as:
 
@@ -36,7 +36,7 @@ The dataset contains patient medical records with various clinical attributes su
 
 ---
 
-## 📊 Exploratory Data Analysis
+##  Exploratory Data Analysis
 
 The notebook includes:
 
@@ -54,7 +54,7 @@ The notebook includes:
 
 ---
 
-## 🔍 Key Findings
+##  Key Findings
 
 - Several features contain missing values and require preprocessing.
 - The dataset consists of both numerical and categorical variables.
@@ -65,7 +65,7 @@ The notebook includes:
 
 ---
 
-## 📈 Technologies Used
+##  Technologies Used
 
 - Python
 - Pandas
@@ -76,7 +76,7 @@ The notebook includes:
 
 ---
 
-## 🚀 Future Work
+##  Future Work
 
 - Feature Encoding
 - Feature Scaling
@@ -88,7 +88,7 @@ The notebook includes:
 
 ---
 
-## 📌 Conclusion
+##  Conclusion
 
 This notebook establishes a solid understanding of the CKD dataset through exploratory data analysis. The insights obtained will guide preprocessing and improve the performance of future machine learning models for Chronic Kidney Disease prediction.
 
