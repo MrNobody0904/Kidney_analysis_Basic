@@ -90,7 +90,7 @@ The notebook includes:
 
 ##  Conclusion
 
-This notebook establishes a solid understanding of the CKD dataset through exploratory data analysis. The insights obtained will guide preprocessing and improve the performance of future machine learning models for Chronic Kidney Disease prediction.
+A lot of features have missing values, which will be imputed smartly in my next notebook dedicated specially to pre-processing. Categorical features are in majority which will be label encoded. A few features are skewed a bit that will be standardized and fixed. The features which have the max impact on output are Haemoglobin, Albumin, red_blood_cell_count Features like packed_cell_volume, serum_creatinine, urea, haemoglobin have a strong correlation with the output classes. I'll also be trying out different ways to get max performance out of the available data.
 
 --
 
